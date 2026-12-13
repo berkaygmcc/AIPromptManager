@@ -1,0 +1,51 @@
+.auth{
+    width: 480px;
+    height: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    padding: 40px;
+    background-color: #ffffff;
+    border: 1px solid #acacaf;
+    border-radius: 16px;
+    box-shadow: 5px 5px 15px rgba(172, 172, 175, 0.5);
+}
+
+.auth h2{
+    font-size: 28px;
+    font-weight: 700;
+    color: #292a30;
+}
+
+.auth button{
+    width: 100%;
+    height: 48px;
+
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.loginButton{
+    background-color: #263449;
+    color: #ffffff;
+    border: 1px solid #acacaf;
+}
+
+.loginButton:hover{
+    background-color: #36476c;
+}
+
+.registerButton{
+    background-color: #ffffff;
+    color: #1b2935;
+    border: 1px solid #acacaf;
+}
+
+.registerButton:hover{
+    background-color: #d1d1d5;
+}

@@ -1,0 +1,181 @@
+
+/* SIDEBAR */
+
+.dashboard{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #f5f5f7;
+}
+
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 260px;
+    background-color: #202127;
+    padding: 40px 24px 28px;
+}
+
+.sidebarTop{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.profile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.profileIcon{
+    background-color: #ffffff;
+    border-radius: 50%;
+}
+
+.username{
+    font-size: 14px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.sidebarDivider{
+    width: 90%;
+    height: 1px;
+    background-color: #131212;
+    margin: 0 auto;
+}
+
+.navigation{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.activeNavigation {
+    padding: 11px 12px;
+    border-radius: 7px;
+    background-color: #34363d;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.logoutButton {
+    width: 100%;
+    padding: 11px 12px;
+
+    border: none;
+    border-radius: 7px;
+    background-color: transparent;
+
+    color: #b8b8b8;
+    font-size: 14px;
+    text-align: center;
+
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.logoutButton:hover {
+    background-color: #34363d;
+    color: #ffffff;
+}
+
+/* CONTENT */
+
+.content{
+    flex: 1;
+    padding: 40px 60px;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.contentHeader{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 36px;
+}
+
+.contentHeaderTitle{
+    font-size: 26px;
+    font-weight: 600;
+    color: #222222;
+    margin: 0;
+}
+
+.contentHeaderDescription{
+    font-size: 14px;
+    color: #777777;
+    margin-top: 4px;
+}
+
+.newPromptButton{
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    background-color: #202127;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.newPromptButton:hover{
+    background-color: #34363d;
+}
+
+.message{
+    color: #e05252;
+    font-size: 14px;
+    text-align: center;
+}
+
+.promptList{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.promptCard{
+    padding: 22px 24px;
+    border: 1px solid #e5e5e8;
+    border-radius: 9px;
+    background-color: #ffffff;
+}
+
+.promptCardHeader{
+    display: flex;
+    justify-content: space-between;
+}
+
+.promptTitle{
+    font-size: 17px;
+    font-weight: 600;
+    color: #292929;
+    cursor: pointer;
+}
+
+.promptDescription{
+    font-size: 12px;
+    color: #777777;
+    margin: 6px 0 18px;
+}
+
+.promptInfo{
+    display: flex;
+    gap: 10px;
+}
+
+.promptInfo span{
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: #f0f0f2;
+    color: #666666;
+    font-size: 12px;
+}

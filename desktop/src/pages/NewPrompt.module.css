@@ -1,0 +1,227 @@
+.promptDetails{
+    width: 100%;
+    height: 100vh;
+    padding: 30px 40px;
+    background-color: #f5f5f7;
+    overflow-y: auto;
+}
+
+.promptDetailsHeader{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.backButton{
+    border: none;
+    background-color: #f5f5f7;
+}
+
+.editButton{
+    border: none;
+    background-color: #f5f5f7;
+}
+
+.deleteButton{
+    border: none;
+    background-color: #f5f5f7;
+}
+
+.actionButtons {
+    display: flex;
+    gap: 10px;
+}
+
+.promptCardDetails{
+    width: 100%;
+    padding: 36px;
+    border: 1px solid #e5e5e8;
+    border-radius: 9px;
+    background-color: #ffffff;
+}
+
+.titleSection{
+    margin-bottom: 36px;
+}
+
+.message{
+    color: #e05252;
+    font-size: 14px;
+    text-align: center;
+}
+
+.promptTitle{
+    color: #292929;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.promptDescription{
+    font-size: 14px;
+    color: #777777;
+    margin: 10px 0 0;
+    line-height: 1.6;
+}
+
+.infoSection{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 24px 0;
+    border: 1px solid #e5e5e8;
+    text-align: center;
+}
+
+.infoSection div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.infoSection div span:first-child {
+    color: #888888;
+    font-size: 13px;
+}
+
+.infoSection div span:last-child {
+    color: #292929;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contentSection{
+    margin-top: 30px;
+}
+
+.contentSection h2{
+    margin-bottom: 12px;
+    color: #292929;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.promptContent{
+    padding: 22px;
+    border: 1px solid #e5e5e8;
+    border-radius: 9px;
+    background-color: #f5f5f7;
+    color: #444444;
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-wrap; /* Kullanıcının bıraktığı boşlukları ve satır sonlarını korur */
+    overflow-wrap: anywhere; /* Metnin kutu dışına taşmasını engeller */
+}
+
+.dateSection{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 28px;
+    padding: 20px;
+    border: 1px solid #e5e5e8;
+}
+
+.dateSection span{
+    color: #888888;
+    font-size: 12px;
+}
+
+/* EDIT */
+
+.editSection{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.editSection div{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.editSection label{
+    color: #888888;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.editSection input{
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #e5e5e8;
+    border-radius: 9px;
+    color: #444444;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.editSection input:focus{
+    border-color: #555557;
+}
+
+.editSection textarea{
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #e5e5e8;
+    border-radius: 9px;
+    color: #444444;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    resize: vertical;
+}
+
+.editSection textarea:focus{
+    border-color: #555557;
+}
+
+.editSection .contentInput{
+    min-height: 280px;
+    line-height: 1.7;
+}
+
+.editSection select{
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #e5e5e8;
+    border-radius: 9px;
+    color: #444444;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.editSection select:hover{
+    border-color: #555557;
+}
+
+.editSection .editSectionRow{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.editSection .saveButton{
+    display: flex;
+    flex-direction: row;
+}
+
+.editSection button{
+    padding: 11px 18px;
+    margin: auto;
+    border: none;
+    border-radius: 7px;
+    background-color: #202127;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.editSection button:hover{
+    background-color: #34363d;
+}

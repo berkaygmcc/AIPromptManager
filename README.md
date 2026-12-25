@@ -1,0 +1,165 @@
+# AI Prompt Manager
+
+A web application for managing and organizing AI prompts.
+
+## Screenshots
+
+<!-- Add your application screenshots here -->
+
+### Login
+![Login Page](screenshots/login.png)
+
+### Register
+![Register Page](screenshots/register.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Prompt Management
+![Prompt Management](screenshots/prompts.png)
+
+### AI Models and Categories
+![AI Models and Categories](screenshots/models-categories.png)
+
+## Features
+
+- **User Authentication:** User registration and login.
+- **Prompt Management:** Create, view, update, and delete AI prompts.
+- **AI Model Management:** Organize prompts according to AI providers and models.
+- **Category Management:** Categorize prompts for easier organization.
+- **MySQL Database:** Store user information, prompts, categories, and AI model data.
+- **REST API:** Communicate between the frontend and backend using HTTP requests and JSON.
+
+## Technologies Used
+
+### Frontend
+- React
+- JavaScript
+- Vite
+
+### Backend
+- Java 21
+- Spring Boot
+- Spring MVC
+- Spring JDBC
+- Maven
+
+### Database
+- MySQL
+
+### Other Tools
+- Git & GitHub
+- MySQL Workbench
+- BCrypt Password Hashing
+
+## Project Architecture
+
+The application uses a layered architecture to separate frontend, backend, and database operations.
+
+```text
+                 Frontend
+              React + Vite
+                    |
+              HTTP / JSON
+                    |
+                 Backend
+                Spring Boot
+                    |
+                Controller
+                    |
+                 Service
+                    |
+                Repository
+                JdbcTemplate
+                    |
+                  MySQL
+```
+
+- **Frontend:** Provides the user interface and sends HTTP requests to the backend.
+- **Controller:** Receives HTTP requests and returns responses.
+- **Service:** Handles application logic.
+- **Repository:** Executes SQL queries using JdbcTemplate.
+- **MySQL:** Stores application data.
+
+## Database Structure
+
+The application uses a MySQL database named `ai_prompt_manager`.
+
+| Table | Description |
+|---|---|
+| `users` | Stores user account information. |
+| `ai_models` | Stores AI providers and model information. |
+| `categories` | Stores prompt categories. |
+| `prompts` | Stores prompts and their related information. |
+
+## Installation and Setup
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Java JDK 21
+- Node.js and npm
+- MySQL Server
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/berkaygmcc/AI-Prompt-Manager.git
+cd AI-Prompt-Manager
+```
+
+### 2. Configure the Database
+
+Create a MySQL database:
+
+```sql
+CREATE DATABASE ai_prompt_manager;
+```
+
+Configure your database connection settings in the backend's `application.properties` file.
+
+### 3. Run the Backend
+
+Open a terminal:
+
+```bash
+cd backend
+```
+
+Run the Spring Boot application:
+
+**Windows:**
+```bash
+mvnw.cmd spring-boot:run
+```
+
+**Linux / macOS:**
+```bash
+./mvnw spring-boot:run
+```
+
+### 4. Run the Frontend
+
+Open another terminal:
+
+```bash
+cd desktop
+npm install
+npm run dev
+```
+
+The Vite development server will provide a local address in the terminal. Open that address in your browser.
+
+## Project Purpose
+
+This project was developed to practice full-stack web application development using Java, Spring Boot, React, and MySQL.
+
+It focuses on building a practical application with user authentication, database operations, REST API communication, and a layered backend architecture.
+
+## Author
+
+**Berkay**
+
+GitHub: [@berkaygmcc](https://github.com/berkaygmcc)

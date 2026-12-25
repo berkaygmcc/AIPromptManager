@@ -40,6 +40,7 @@ The frontend is developed with React and Vite, and Electron is used to run the w
 - React
 - JavaScript
 - Vite
+- Electron
 
 ### Backend
 - Java 21
@@ -58,31 +59,32 @@ The frontend is developed with React and Vite, and Electron is used to run the w
 
 ## Project Architecture
 
-The application uses a layered architecture to separate frontend, backend, and database operations.
+The application is built with a web-based frontend and a Java backend. Electron provides a desktop environment for running the React application.
 
 ```text
-                 Frontend
-              React + Vite
-                    |
-              HTTP / JSON
-                    |
-                 Backend
-                Spring Boot
-                    |
-                Controller
-                    |
-                 Service
-                    |
-                Repository
-                JdbcTemplate
-                    |
-                  MySQL
+       Web Browser / Electron
+                 |
+           React + Vite
+                 |
+            HTTP / JSON
+                 |
+          Spring Boot API
+                 |
+             Controller
+                 |
+              Service
+                 |
+             Repository
+             JdbcTemplate
+                 |
+               MySQL
 ```
 
-- **Frontend:** Provides the user interface and sends HTTP requests to the backend.
-- **Controller:** Receives HTTP requests and returns responses.
-- **Service:** Handles application logic.
-- **Repository:** Executes SQL queries using JdbcTemplate.
+- **React + Vite:** Builds the web-based user interface.
+- **Electron:** Allows the frontend to run as a desktop application.
+- **Controller:** Handles incoming HTTP requests.
+- **Service:** Contains the application's business logic.
+- **Repository:** Performs database operations using JdbcTemplate.
 - **MySQL:** Stores application data.
 
 ## Database Structure

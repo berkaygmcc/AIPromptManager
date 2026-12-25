@@ -158,11 +158,20 @@ npm run dev
 
 The Vite development server will provide a local address in the terminal. Open that address in your browser.
 
+### 5. Run the Desktop Application with Electron
+
+Open another terminal in the desktop directory and run:
+
+```bash
+npm run electron
+```
+This starts the Electron desktop application, allowing you to use the web-based application in a desktop window.
+
 ## Project Purpose
 
-This project was developed to practice full-stack web application development using Java, Spring Boot, React, and MySQL.
+This project was developed to practice full-stack web application development using Java, Spring Boot, React, Electron, and MySQL.
 
-It focuses on building a practical application with user authentication, database operations, REST API communication, and a layered backend architecture.
+It focuses on building a practical web application that can also run as a desktop application through Electron. The project covers user authentication, database operations, REST API communication, and a layered backend architecture.
 
 ## Author
 

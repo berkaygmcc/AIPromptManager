@@ -1,6 +1,10 @@
 # AI Prompt Manager
 
-A web application for managing and organizing AI prompts.
+A web-based application built with React and Spring Boot for managing and organizing AI prompts.
+
+The application provides a user-friendly interface for creating, editing, deleting, and organizing AI prompts. It uses a Spring Boot backend and a MySQL database to manage application data.
+
+The frontend is developed with React and Vite, and Electron is used to run the web application as a desktop application.
 
 ## Screenshots
 

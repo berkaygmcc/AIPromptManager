@@ -19,8 +19,8 @@ The frontend is developed with React and Vite, and Electron is used to run the w
 ### Dashboard
 <img width="1180" height="760" alt="Dashboard" src="https://github.com/user-attachments/assets/409f5c0f-8b77-4063-a1b0-0c9af61b032b" />
 
-### Prompt Management
-![Prompt Management](screenshots/prompts.png)
+### Prompt Details
+<img width="1179" height="759" alt="PromptDetails" src="https://github.com/user-attachments/assets/6882c1d7-ab5f-4d8a-88c4-5410c4cbe7b8" />
 
 ### AI Models and Categories
 ![AI Models and Categories](screenshots/models-categories.png)

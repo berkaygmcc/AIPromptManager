@@ -22,11 +22,12 @@ The frontend is developed with React and Vite, and Electron is used to run the w
 ### Prompt Details
 <img width="1179" height="759" alt="PromptDetails" src="https://github.com/user-attachments/assets/6882c1d7-ab5f-4d8a-88c4-5410c4cbe7b8" />
 
+### Edit Prompt
+<img width="1184" height="757" alt="EditPrompt" src="https://github.com/user-attachments/assets/5cf6aac2-5468-4eea-9ee8-a986637dddce" />
+
 ### New Prompt
 <img width="1181" height="759" alt="NewPrompt" src="https://github.com/user-attachments/assets/0a22d028-57a4-4e0a-bf46-a58dea09d574" />
 
-### Edit Prompt
-<img width="1184" height="757" alt="EditPrompt" src="https://github.com/user-attachments/assets/5cf6aac2-5468-4eea-9ee8-a986637dddce" />
 
 ## Features
 

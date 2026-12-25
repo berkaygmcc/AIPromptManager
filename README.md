@@ -172,9 +172,3 @@ This starts the Electron desktop application, allowing you to use the web-based 
 This project was developed to practice full-stack web application development using Java, Spring Boot, React, Electron, and MySQL.
 
 It focuses on building a practical web application that can also run as a desktop application through Electron. The project covers user authentication, database operations, REST API communication, and a layered backend architecture.
-
-## Author
-
-**Berkay**
-
-GitHub: [@berkaygmcc](https://github.com/berkaygmcc)

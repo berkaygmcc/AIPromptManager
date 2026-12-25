@@ -14,10 +14,10 @@ The frontend is developed with React and Vite, and Electron is used to run the w
 <img width="1180" height="759" alt="Login" src="https://github.com/user-attachments/assets/8608eba6-db79-4b4c-a32f-22dd6a4f1b74" />
 
 ### Register
-![Register Page](screenshots/register.png)
+<img width="1180" height="760" alt="Register" src="https://github.com/user-attachments/assets/6a2b0188-abad-4c3b-9010-a082f1c0b32d" />
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+<img width="1180" height="760" alt="Dashboard" src="https://github.com/user-attachments/assets/409f5c0f-8b77-4063-a1b0-0c9af61b032b" />
 
 ### Prompt Management
 ![Prompt Management](screenshots/prompts.png)

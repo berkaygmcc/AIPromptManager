@@ -11,7 +11,7 @@ The frontend is developed with React and Vite, and Electron is used to run the w
 <!-- Add your application screenshots here -->
 
 ### Login
-![Login Page](<img width="1180" height="759" alt="Login" src="https://github.com/user-attachments/assets/8608eba6-db79-4b4c-a32f-22dd6a4f1b74" />)
+<img width="1180" height="759" alt="Login" src="https://github.com/user-attachments/assets/8608eba6-db79-4b4c-a32f-22dd6a4f1b74" />
 
 ### Register
 ![Register Page](screenshots/register.png)
